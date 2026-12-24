@@ -2,7 +2,7 @@
 
 Finds companies with a reason to buy now.
 
-**Tools:** Murf.ai. Python, Apify, Postgres, Next.js, GitHub Actions, Crunchbase
+**Tools:** Python, Apify, Postgres, Next.js, GitHub Actions, Crunchbase
 
 ## The problem
 
