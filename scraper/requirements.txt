@@ -1,0 +1,9 @@
+# Pinned below 2.0: apify-client 3.x (the actual current latest — PyPI's
+# `pip index versions` cache misled us into thinking 1.12.2 was latest)
+# changed ActorClient.call() to return a typed Run object instead of a
+# plain dict, breaking run["defaultDatasetId"] access in both
+# reddit_sourcing.py and x_sourcing.py. Confirmed via a real failed GitHub
+# Actions run (2026-09-21) before pinning this.
+apify-client>=1.7.0,<2.0.0
+feedparser>=6.0.0
+psycopg2-binary>=2.9.0
