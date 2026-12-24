@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f8f7fc;
+  --foreground: #1e1b2e;
+
+  --brand-purple: #7c3aed;
+  --brand-purple-dark: #5b21b6;
+  --brand-purple-light: #f3effe;
+  --brand-orange: #f97316;
+  --brand-orange-light: #fff1e6;
+  --surface: #ffffff;
+  --border-soft: #ece9f4;
+  --text-secondary: #6f6b80;
+  --text-muted: #9691a4;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-roboto);
+}
+
+/* Deliberately no dark-mode override — this app always renders the light
+   purple/orange/white theme regardless of OS preference. */
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
