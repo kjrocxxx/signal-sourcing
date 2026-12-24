@@ -1,0 +1,27 @@
+name: RSS sourcing
+
+on:
+  # To run daily, uncomment once the secrets are set:
+  # schedule:
+  #   - cron: "15 13 * * *"
+  workflow_dispatch: {}
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: scraper
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - run: pip install -r requirements.txt
+
+      - name: Run RSS sourcing
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+        run: python rss_sourcing.py
